@@ -124,12 +124,13 @@ Founder of **[Ulusoy Digital](https://ulusoydigital.com)**, specializing in high
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=muqo16&show_icons=true&theme=dark&hide_border=true&count_private=true&title_color=2563EB&icon_color=2563EB&text_color=9CA3AF&bg_color=0D1117" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muqo16&layout=compact&theme=dark&hide_border=true&title_color=2563EB&text_color=9CA3AF&bg_color=0D1117" alt="Top Languages" height="165"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=muqo16&show_icons=true&theme=dark&hide_border=true&count_private=true&title_color=2563EB&icon_color=2563EB&text_color=9CA3AF&bg_color=0D1117" alt="GitHub Stats" height="165"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=muqo16&layout=compact&theme=dark&hide_border=true&title_color=2563EB&text_color=9CA3AF&bg_color=0D1117" alt="Top Languages" height="165"/>
 
 <br/>
+<br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=muqo16&theme=dark&hide_border=true&stroke=2563EB&ring=2563EB&fire=2563EB&currStreakNum=2563EB" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=muqo16&theme=dark&hide_border=true&stroke=2563EB&ring=2563EB&fire=2563EB&currStreakNum=2563EB" alt="GitHub Streak" />
 
 </div>
 
