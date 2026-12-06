@@ -35,7 +35,7 @@ Founder of **[Ulusoy Digital](https://ulusoydigital.com)**, specializing in high
 `PHP` · `Python` · `C#` · `Go` · `JavaScript` · `TypeScript` · `SQL`
 
 ### AI & LLM Ecosystem
-`DeepSeek V3/R1` · `Google Gemini` · `OpenAI GPT-4o` · `Anthropic Claude` · `Ollama (Local LLM)` · `Flux Engine`
+`Claude Fable 5.2` · `Claude Opus 5.5` · `Claude Sonnet 5.5` · `Claude Haiku 5.5` · `DeepSeek V3/R1` · `Google Gemini` · `OpenAI` · `Ollama (Local LLM)` · `Flux Engine`
 
 ### Frameworks & Infrastructure
 `WordPress Core/Plugin API` · `FastAPI` · `.NET Core` · `Docker` · `Git` · `Linux / Windows API` · `MySQL / PostgreSQL`
